@@ -3,7 +3,8 @@ File Extension: .json
 Exporter Type: Config/Other
 ```
 
-This Exporter allows you to export "Rotable Model Objects" JSON snippets for the "IV" formely known as "Transport Simulator" Mod.
+This Exporter allows you to export "Rotable Model Objects" JSON snippets for the "IV"    
+(formely known as "Transport Simulator") Minecraft Mod.
 
 Export info:
 - the Exporter expects all [[Marker]]s to be in a group called `tsiv_rmo`
