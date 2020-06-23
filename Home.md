@@ -26,7 +26,7 @@ Welcome to the FMT-Standalone wiki!
   - [[WaveFront OBJ Exporter]]
   - [[Marker List Exporter]]
   - [[TiM FVTM v3 Format Exporter]]
-  - [[TS/IV Rotable Objects Exporter]]
+  - [[TS/IV Rotable Model Objects Exporter]]
   - [[Default Flansmod Exporter]]
   - [[AABB Exporter]] (AxisAlignedBB for Blocks)
 - Other Features
