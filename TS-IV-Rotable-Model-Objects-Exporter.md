@@ -1,6 +1,7 @@
 ```yaml
-File Extension: .json
-Exporter Type: Config/Other
+Name: TS/IV Rotable Model Objects Exporter
+Type: Config/Other
+File Extensions: *.json
 ```
 
 This Exporter allows you to export "Rotable Model Objects" JSON snippets for the "IV"    
