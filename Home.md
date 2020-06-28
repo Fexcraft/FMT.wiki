@@ -1,7 +1,14 @@
 Welcome to the FMT-Standalone wiki!
 (work in progress)
 
-- [[What is FMT?]]
+- - - - -
+
+Video Guides:
+- Auto-Tex-Pos and Texture Groups (basic) https://youtu.be/msd4WKJZyfM
+
+- - - - -
+
+General Informational Pages:
 - Polygons
   - [[Boxes]]
   - [[Shapeboxes]]
